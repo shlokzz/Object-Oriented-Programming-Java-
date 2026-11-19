@@ -10,7 +10,7 @@ public class PhysicalProduct extends Product{
         // TODO (b): full constructor.
         // First line must be super(id, name, price);
         // then assign this.weightKg and this.dimensions
-        public PhysicalProduct(Long id, String name, double price, String dimensions, double weightKg){
+        public PhysicalProduct(Long id, String name, double price, double weightKg, String dimensions){
             super(id, name, price);
             this.weightKg = weightKg;
             this.dimensions = dimensions;
