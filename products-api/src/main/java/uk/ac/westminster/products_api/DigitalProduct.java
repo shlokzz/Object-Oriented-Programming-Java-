@@ -3,6 +3,7 @@ package uk.ac.westminster.products_api;
 public class DigitalProduct extends Product {
     private String downloadUrl;
     private double fileSizeMB;
+
     // no-arg constructor — Jackson needs this to build
     // an object from an incoming JSON request body
     public DigitalProduct() {}
@@ -11,9 +12,11 @@ public class DigitalProduct extends Product {
         this.downloadUrl = downloadUrl;
         this.fileSizeMB = fileSizeMB;
     }
+
     public String getDownloadUrl() {
         return downloadUrl;
     }
+
     public double getFileSizeMB() {
     return fileSizeMB;
     }
