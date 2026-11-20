@@ -20,7 +20,8 @@ public class ProductController {
     }
 
     @PostMapping("/products")
-    public Product addProduct(@RequestBody Product product) {
+    public Product addProduct(@RequestBody DigitalProduct product) {
+        // Temporary fix for Activity-3: Jackson cannot instantiate abstract Product class
         return productService.addProduct(product);
     }
 

@@ -24,7 +24,7 @@ public class PhysicalProduct extends Product{
         }
         @Override
         public String getSummary() {
-            return "Digital: " + getName()
+            return "Physical: " + getName()
                 + " | Download: " + weightKg;
     }
 }
