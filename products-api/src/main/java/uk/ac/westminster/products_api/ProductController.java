@@ -7,8 +7,13 @@ import java.util.List;
 @RestController
 public class ProductController {
     // Spring creates the ProductService and hands it over.
-    @Autowired
-    private ProductService productService;
+    private final ProductService productService;
+    public ProductController(ProductService productService) {
+        this.productService = productService;
+    }
+    // No @Autowired needed: one constructor,
+    // so Spring uses it automatically
+
     @GetMapping("/products")
     public List<Product> getAllProducts() {
         return productService.getAllProducts();
