@@ -1,0 +1,23 @@
+@startuml
+title Product Class Diagram
+
+abstract class Product
+class DigitalProduct
+interface Discountable
+interface ProductRepository
+class InMemoryProductRepository
+class ProductService
+class ProductController
+class ProductNotFoundException
+
+Product <|-- DigitalProduct
+
+Discountable <|.. DigitalProduct
+ProductRepository <|.. InMemoryProductRepository
+
+ProductController --> ProductService
+ProductService --> ProductRepository
+
+ProductService ..> ProductNotFoundException : throws
+
+@enduml
